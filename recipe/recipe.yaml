@@ -1,5 +1,5 @@
 context:
-  version: "0.26.2"
+  version: "0.27.0"
 
 package:
   name: openai-agents
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/o/openai-agents/openai_agents-${{ version }}.tar.gz
-    sha256: 407be549b076d5f9d8172ed09a664cc26dd66a083a64a55fe4a54d248ab42f26
+    sha256: 0156cdb28f363b097b13fc975323326d39fa15c1030c7b5d0fbd0140df189ec3
 
 build:
   script: ${{ PYTHON }} -m pip install .
@@ -26,10 +26,14 @@ requirements:
     - griffelib >=2,<3
     - typing-extensions >=4.12.2,<5
     - requests >=2.0,<3
-    - types-requests >=2.0,<3
-    - websockets >=15.0,<17
-    - mcp >=1.19.0,<3
-    - httpx2
+    - websockets >=15.0,<18
+    - mcp >=1.30.0,<3,!=2.0.*,!=2.1.*
+    - certifi >=2026.10.19
+    - httpx2 >=2.12.0
+    - pyjwt >=2.15.0
+    - python-multipart >=0.0.31
+    - starlette >=1.3.1
+    - urllib3 >=2.8.0
 
 tests:
   - python:
