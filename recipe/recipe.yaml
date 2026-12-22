@@ -1,5 +1,5 @@
 context:
-  version: "0.28.0"
+  version: "0.29.0"
 
 package:
   name: openai-agents
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/o/openai-agents/openai_agents-${{ version }}.tar.gz
-    sha256: 926307da412151c7eaaa265c52c85b981b692eeef93c832bf1bc42a95bfc222d
+    sha256: 34202404e5b3a9f337dbb9602b33a8d7839df0a07da15f7863586679570142fe
 
 build:
   script: ${{ PYTHON }} -m pip install .
